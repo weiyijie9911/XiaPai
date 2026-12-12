@@ -1,0 +1,5 @@
+*.task binary
+*.jar binary
+android/gradlew text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
